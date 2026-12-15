@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: azure;
+}
+.container{
+    height: 40vw;
+    width: 40vw;
+    border: 1rem solid rgba(0,0,0,0.5);
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(3, minmax(0, 1fr));
+}
+.box{
+    background-color: beige;
+    border: 2px solid black;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 10em;
+}
+.disc{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-weight: bold;
+    font-size: 2em;
+    border: 3px solid rgba(0,0,0,0.5);
+    padding: 10px;
+    border-radius: 20px;
+    background-color: rgba(0,0,0,0.5);
+    color: greenyellow;
+}
+.start{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    height: 3em;
+    width: 7em;
+    background-color: brown;
+    color: aliceblue;
+
+}
+.side{
+    position: absolute;
+    top: 100px;
+    left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.side input{
+    border: 2px solid rgba(0,0,0,0.5);
+    border-radius: 5px;
+    height: 2em;
+    font-size: large;
+    padding: 2px;
+}
+.side button{
+    height: 3em;
+    background-color: aquamarine;
+    border-radius: 5px;
+    font-size: medium;
+}
